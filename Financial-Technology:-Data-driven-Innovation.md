@@ -3,10 +3,10 @@
 ### ***Dr. Margaret Holen***
 
 
-**Course Syllabus**
+### **Course Syllabus**
 
 
-**Summary:**
+**Summary**
 
 Over recent decades, novel data sources and machine learning models have
 enabled rapid evolution across financial services, with especially
