@@ -1,4 +1,6 @@
-<img align = "center" src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/image/Sample-bias-fish-adj.jpeg" width="300"  />
+<p align="center">
+<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/image/Sample-bias-fish-adj.jpeg" width="300"  />
+<\p>
 <\br>
 <h1 align = "center">
 Financial Technology & Data Innovation
