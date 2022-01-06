@@ -1,8 +1,4 @@
-**
-***
-ORF473/Special Topics:**
-
-**Financial Technology and Data-Driven Innovation**
+# **Financial Technology and Data-Driven Innovation**
 
 **Dr. Margaret Holen**
 
