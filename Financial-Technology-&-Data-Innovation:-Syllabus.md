@@ -6,7 +6,7 @@ Columbia University Fall 2020 (Stats GR5293-004)
 Course Syllabus
 <\h3>
 <h4 align="center">
-Margaret Holen
+Dr. Margaret Holen
 <\h4>
 
 
