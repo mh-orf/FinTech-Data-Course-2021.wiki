@@ -1,7 +1,7 @@
-<h1 align="center">
-Princeton University Spring 2021 (ORF 473) <br /> & 
+<h2 align="center">
+Princeton University Spring 2021 (ORF 473) <br /> 
 Columbia University Fall 2020 (Stats GR5293-004)
-<\h1>
+<\h2>
 <h3 align="center">
 _Dr. Margaret Holen_
 <\h3>
