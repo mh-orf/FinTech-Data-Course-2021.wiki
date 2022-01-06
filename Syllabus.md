@@ -1,3 +1,5 @@
+<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/image/Sample-bias-fish-adj.jpeg" width="300" align = "center" />
+<\br>
 <h1 alight = "center">
 Financial Technology & Data Innovation
 <\h1>
@@ -12,7 +14,7 @@ Course Syllabus
 Margaret Holen
 <\h4> <\br>
 
-<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/image/Sample-bias-fish-adj.jpeg" width="200" align = "center" />
+
 
 
 **Summary**
