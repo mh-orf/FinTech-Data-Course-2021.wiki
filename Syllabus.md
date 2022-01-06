@@ -25,9 +25,9 @@ Over recent decades, novel data sources and machine learning models have
 enabled rapid evolution across financial services, with especially
 radical and ongoing shifts in consumer lending. This multidisciplinary
 course presents data science topics in the context of the finance, business
-strategy and policy issues important in "FinTech" lending, including fairness and
+strategy and policy issues, including fairness and
 explainability of machine learning algorithms. Class work spans
-traditional technical assignments, readings, and class discussion
+traditional technical assignments, readings, writing, and class discussion
 complemented by outside speakers.
 
 **Learning Objectives**
