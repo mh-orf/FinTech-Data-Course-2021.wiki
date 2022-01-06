@@ -1,5 +1,7 @@
 <p align="center">
 <img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/image/Sample-bias-fish-adj.jpeg" width="200"  />
+<\p>
+<p align="center">
  <em>Caption TBD</em>
 <\p>
 <\br>
