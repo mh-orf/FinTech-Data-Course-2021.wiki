@@ -1,14 +1,17 @@
-<h2 align="center">
+<h1 alight = "center">
+Financial Technology & Data Innovation
+<\h1>
+<h3 align="center">
 Princeton University Spring 2021 <a href="https://registrar.princeton.edu/course-offerings/course-details?term=1214&courseid=012024">(ORF473) </a> <br /> 
 Columbia University Fall 2020 (Stats GR5293-004)
-<\h2>
+<\h3>
 <h3 align="center">
 Course Syllabus
 <\h3>
 <h4 align="center">
-Dr. Margaret Holen
+Margaret Holen
 <\h4>
-
+<img src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/image/Sample-bias-fish-adj.jpeg" width="200" />
 
 **Summary**
 
