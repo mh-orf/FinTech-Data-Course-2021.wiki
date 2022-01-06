@@ -38,8 +38,7 @@ complemented by outside speakers.
 
 **Prerequisites**
 
-Core courses in Statistics, Probability, and Financial Mathematics,
-through relevant course work or equivalent.
+Core courses in Statistics, Probability, and Financial Mathematics
 
 **Course Grades and Processes**
 
