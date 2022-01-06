@@ -1,4 +1,6 @@
-**ORF473/Special Topics:**
+**
+***
+ORF473/Special Topics:**
 
 **Financial Technology and Data-Driven Innovation**
 
@@ -85,7 +87,7 @@ through relevant course work or equivalent.
     Optimization; Bias/Variance/Sparsity/Penalties; Data: testing vs.
     training, aggregates, outliers).
 
-3.  ***<u>Fair & Explainable Algorithms</u> \[**Week 10-12\]*
+3.  ***<u>Fair & Explainable Algorithms</u>** \[Week 10-12\]*
 
 -   Fairness concepts from psychology, law and statistics/machine
     learning (Distributive vs. Procedural fairness; Disparate impact vs.
