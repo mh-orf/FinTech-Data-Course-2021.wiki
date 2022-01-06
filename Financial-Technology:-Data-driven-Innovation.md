@@ -1,5 +1,6 @@
 <h1 align="center">
-Princeton University Spring 2021 (ORF 473) \& Columbia University Fall 2020 (Stats GR5293-004)
+Princeton University Spring 2021 (ORF 473) <br /> & 
+Columbia University Fall 2020 (Stats GR5293-004)
 <\h1>
 <h3 align="center">
 _Dr. Margaret Holen_
