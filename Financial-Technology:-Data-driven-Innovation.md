@@ -1,14 +1,10 @@
-# **Financial Technology and Data-Driven Innovation**
+## ** Princeton University Spring 2021 / Columbia University Fall 2020 **
 
-**Dr. Margaret Holen**
+### ***Dr. Margaret Holen***
 
-**Princeton University**
-
-Spring 2021
 
 **Course Syllabus**
 
-*as of September 1, 2021*
 
 **Summary:**
 
