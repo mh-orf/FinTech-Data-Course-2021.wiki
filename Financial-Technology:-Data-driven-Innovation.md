@@ -2,10 +2,10 @@
 Princeton University Spring 2021 (ORF 473) & Columbia University Fall 2020 (Stats GR5293-004)
 <\h1>
 <h3 alight="center">
-***Dr. Margaret Holen***
-
+*Dr. Margaret Holen*
+<\h3>
+<h3 alight="center">
 Course Syllabus
-
 <\h3>
 
 **Summary**
