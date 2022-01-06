@@ -1,5 +1,5 @@
 <h2 align="center">
-Princeton University Spring 2021 (ORF 473) <br /> 
+Princeton University Spring 2021 [ORF473](https://registrar.princeton.edu/course-offerings/course-details?term=1214&courseid=012024) <br /> 
 Columbia University Fall 2020 (Stats GR5293-004)
 <\h2>
 <h3 align="center">
