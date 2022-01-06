@@ -40,9 +40,9 @@ complemented by outside speakers.
 
 Core courses in Statistics, Probability, and Financial Mathematics
 
-**Course Grades and Processes**
+**Course Grading**
 
--   Participation (**10%**): Attendance and active participation
+-   Participation (**10%**): Attendance is required
 
 -   Assigned Reading & Responses (**10**%): Weekly assignments
 
