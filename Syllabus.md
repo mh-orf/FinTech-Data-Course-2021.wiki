@@ -10,7 +10,7 @@ Course Syllabus
 <\h3>
 <h4 align="center">
 Margaret Holen
-<\h4>
+<\h4> <\br>
 
 <img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/image/Sample-bias-fish-adj.jpeg" width="200" align = "center" />
 
