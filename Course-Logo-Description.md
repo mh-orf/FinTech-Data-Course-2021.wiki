@@ -3,7 +3,7 @@
 <\p>
 
 This course "logo" combines images from two sources related to core themes of the course:
-* The plane-with-bullets image illustrates the importance of "thinking outside the data," and is a common illustration of survivorship bias. It specifically refers to a famous example of "thinking outside the data" by Columbia University statistician Abraham Wald. Wald recognized that the most vulnerable parts of aircraft were those that showed no damage on returning planes.  (The planes with damage in the most critical areas did not return to base.) Please see detailed citation below.) 
+* The plane-with-bullets image illustrates the importance of "thinking outside the data," and is a common illustration of survivorship bias. It specifically refers to a famous example of "thinking outside the data" by Columbia University statistician Abraham Wald. Wald recognized that the most vulnerable parts of aircraft were those that showed no damage on returning planes - those with damage in critical areas did not return to base. 
 * The fish illustrate the puzzling explanation offered to consumers on credit scores (see below for link), and more broadly illustrate power and peril of analogies and adopting tools across domains. With the tremendous potential of technologies come the potential for unwitting mis-steps. Critical thinking remains an essential tool for engineers and innovators. 
 
 Sources:
