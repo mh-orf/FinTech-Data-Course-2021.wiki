@@ -15,5 +15,5 @@ Sources:
 
 Comments:
 * Wald's study illustrates "thinking outside the data." For consumers, traditional credit data is dominated by payment histories on credit products, reflecting 'survivorship' of some initial approval process. In contrast, for corporations, traditional credit analysis focuses on financial accounts. FinTech innovators like Petal, Upstart and FundingU use account data for consumers, along with their "human capita assets" like education. 
-* What constitutes and explanation? Does your credit score remind you of a goldfish? Analogies can be powerful but can also be absurd. Successful engineering requires applying tools to new contexts, but beware of flying your drone into your fish bowl.
+* What constitutes an explanation? Does your credit score remind you of a goldfish? Analogies can be powerful but can also be absurd. Successful engineering requires applying tools to new contexts, but beware of flying your drone into your fish bowl.
 
