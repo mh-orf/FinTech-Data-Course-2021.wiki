@@ -21,6 +21,6 @@ https://en.wikipedia.org/wiki/Survivorship_bias#/media/File:Survivorship-bias.sv
 
 
 Reflections on these images:
-* Wald's famous WWII study illustrates "thinking outside the data." For consumers, traditional credit data focuses on repayment histories on credit products, reflecting 'survival' of some initial approval process. 
+* Wald's insight illustrates the importance of "thinking outside the data."  The idea of survivor bias is important in many business contexts. Traditional credit data focuses on repayment histories on credit products, reflecting 'survival' of some initial approval process. 
 * What constitutes an explanation? Does your credit score remind you of a goldfish? Analogies can be powerful but can also be absurd. Successful engineering requires applying tools to new contexts, but beware of flying your drone into your fish bowl.
 
