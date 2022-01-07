@@ -74,7 +74,7 @@ Core courses in Statistics, Probability, and Financial Mathematics
     Confidence Intervals; Non-ID Bernoulli processes: Priors and
     Bernstein-von-Mises’ theorem; Bootstrapping/resampling estimates;
     Correlations and copulas; Population drift and negative selection;
-    Capital structure and Warehous Financing/Securitization
+    Financing portfolios with Warehouses & Securitization
 
 2.  ***<u>ML Algorithms for Credit Scoring</u>** \[Week 5-9\]*
 
