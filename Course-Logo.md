@@ -21,6 +21,6 @@ https://en.wikipedia.org/wiki/Survivorship_bias#/media/File:Survivorship-bias.sv
 
 
 Reflections on these images:
-* Wald's insight illustrates the importance of "thinking outside the data."  The idea of survivor bias is important in many business contexts. Traditional credit data focuses on repayment histories on credit products, reflecting 'survival' of some initial approval process. 
+* Wald's insight illustrates the importance of "thinking outside the data."  Most data processes have limitations, or biases in a statistical sense, and survivor bias is just one form of sample bias. This is especially the case with traditional consumer lending data, which focuses on repayment of loans that were made previously, so only consumers who 'survive' some initial selection process are represented. FinTech lenders like Petal and FundingU use novel data sources to overcome that bias, allowing them to engage with a larger pool of consumers.
 * What constitutes an explanation? Does your credit score remind you of a goldfish? Analogies can be powerful but can also be absurd. Successful engineering requires applying tools to new contexts, but beware of flying your drone into your fish bowl.
 
