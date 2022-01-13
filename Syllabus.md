@@ -28,19 +28,12 @@ traditional technical assignments, readings, writing, and class discussion
 complemented by outside speakers.
 
 **Learning Objectives**
-
--   Reason through issues about data and model choices in a systematic
-    manner, taking and defending different viewpoints by integrating
-    rigorous mathematical and statistical insights with those from other
-    disciplines.
-
--   Develop a competence with technical material in finance, risk,
+- Reason through issues by combining quantitative analysis, rigorous mathematical logic, and context from the application domain, including business goals, social values, and regulatory constraints.  
+-   Develop a competence with technical topics in finance, risk,
     machine learning and algorithmic fairness, and gain experience with
     common data science tools.
 
--   Gain insight into contemporary financial services markets and
-    ongoing innovation from industry speakers, readings and class
-    discussions.
+-   Gain insight into contemporary financial services markets and ongoing innovation from industry speakers, readings and class discussions.
 
 **Prerequisites**
 
