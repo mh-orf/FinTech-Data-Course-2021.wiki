@@ -78,8 +78,8 @@ complemented by outside speakers.
     Prediction Models; Evolution of Algorithms and Common Task Frameworks
 
 -   ML Algorithms for credit scores/ supervised learning classification
-    algorithms: Score functional forms; Metrics/loss functions; Testing, training and cross-validating;
-    Bias vs. Variance; Sparsity and Penalties; Data preparation e.g. training, aggregates, outliers
+    algorithms: Score functional forms (Linear vs. Tree models); Metrics/loss functions; Testing, training and cross-validating;
+    Bias vs. Variance; Sparsity, Penalties; Ensembles and Boosting; Data preparation, e.g. training, aggregates, outliers
 
 3.  ***<u>Fair & Explainable Algorithms</u>** \[Week 10-12\]*
 
