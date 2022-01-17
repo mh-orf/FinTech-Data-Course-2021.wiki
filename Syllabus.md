@@ -18,18 +18,18 @@ Margaret Holen
 
 **Summary**
 
-Over recent decades, novel data sources and machine learning models have
+Over recent decades, new data sources and machine learning models have
 enabled rapid evolution across financial services, with especially
 radical and ongoing shifts in consumer lending. This multidisciplinary
-course presents data science topics in the context of the finance, business
+course presents data science topics in the context of finance, business
 strategy and policy issues, including fairness and
-explainability of machine learning algorithms. Class work spans
-traditional technical assignments, readings, writing, and class discussion
+explainability of machine learning algorithms. Required work includes
+traditional technical problem sets, assigned reading and class discussion
 complemented by outside speakers.
 
 **Learning Objectives**
 - Reason through issues by combining quantitative analysis, rigorous mathematical logic, and context from the application domain, including business goals, social values, and regulatory constraints.  
--   Develop a competence with technical topics in finance, risk,
+-   Develop competence with technical topics in finance, risk,
     machine learning and algorithmic fairness, and gain experience with
     common data science tools.
 
@@ -38,6 +38,7 @@ complemented by outside speakers.
 **Prerequisites**
 
 - Core courses in Statistics, Probability, and Financial Mathematics
+- Previous experience with Python and common libraries (e.g. numpy, pandas, matoplotlib)
 
 **Course Grading**
 
@@ -71,28 +72,26 @@ complemented by outside speakers.
 
 2.  ***<u>ML Algorithms for Credit Scoring</u>** \[Week 5-9\]*
 
--   Objectives of Scoring Algorithms (Ranking, Calibration, Population
-    Density, Receiver-operator curves/ROC, AUC); Model Goals and Types
-    (Casual, Bayesian, Frequentist; Generative, Discriminative,
-    Prediction Models); Evolution of Algorithms / Common Task Frameworks
+-   Objectives of Scoring Algorithms e.g. Ranking, Calibration, Population
+    Density, Receiver-operator curves, Area-under-the-curve; Model Goals and Types
+    e.g. Casual, Bayesian, Frequentist; Generative, Discriminative,
+    Prediction Models; Evolution of Algorithms and Common Task Frameworks
 
 -   ML Algorithms for credit scores/ supervised learning classification
-    algorithms. (Score functions forms; Metrics/loss functions;
-    Optimization; Bias/Variance/Sparsity/Penalties; Data: testing vs.
-    training, aggregates, outliers).
+    algorithms: Score functional forms; Metrics/loss functions; Testing, training and cross-validating;
+    Bias vs. Variance; Sparsity and Penalties; Data preparation e.g. training, aggregates, outliers
 
 3.  ***<u>Fair & Explainable Algorithms</u>** \[Week 10-12\]*
 
 -   Fairness concepts from psychology, law and statistics/machine
-    learning (Distributive vs. Procedural fairness; Disparate impact vs.
-    Disparate treatment; ‘Legitimate business purposes’; Case studies:
-    AppleCard-2019, Upstart-2020)
+    learning, e.g. Distributive vs. Procedural fairness; Disparate impact vs.
+    Disparate treatment; ‘Legitimate business purposes’; Case studies including
+    AppleCard-2019, Upstart-2020 
 
--   Metrics for distributive fairness; incompatibility of metrics (Case
-    study: ProPublica-2016)
+-   Metric definitions for distributive fairness, e.g. Demographic parity, Equal acceptance, Predictive parity; Incompatibility of metrics; Case study: ProPublica-2016
 
--   Explainable model purposes and approaches (Black box vs.
-    Interpretable models, Post-hoc methods, Interactive tools)
+-   Explainable models and Procedural Fairness, Black box vs.
+    Interpretable models, Post-hoc methods for complex models
 
 **Selected Readings & References:**
 
@@ -216,7 +215,7 @@ IV\. Statistics, Machine Learning & Data Science
 *Guest speakers provide insights into industry practice and ongoing
 research, and they model systematic reasoning skills.*
 
-*Previous semesters’ guest speakers have included: Jeannie Tarkenton,
+*Previous guest speakers have included: Jeannie Tarkenton,
 Co-Founder & CEO, FundingU, an inclusive FinTech lender; Aaron Klein,
 Fellow, Brookings Institute; Laura Kornhauser, Co-Founder & CEO,
 Stratyfy, an ML Platform Company; David Ehrich, Co-founder of Petal and
