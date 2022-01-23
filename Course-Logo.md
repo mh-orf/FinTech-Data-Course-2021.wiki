@@ -8,14 +8,16 @@ Sources:
 <img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/Not_Like_the_Others.png" width="500"  />
 <\p>
 
-* __Plane__: Illustration of a well-known survivorship bias example. Statistician Abraham Wald was asked to propose where planes flying over Europe should be reinforced.  Damage had been observed on returning planes, so of course many assumed areas where damage was observed were the ones that should be more protected.  Wald clelverly realized that the the planes with damage outside those areas received fatal damage This illustration from Wikipedia is based on the original report by Abraham Wald (1943), picture concept by Cameron Moll (2005, claimed on Twitter and credited by Mother Jones), new version by McGeddon based on a Lockheed PV-1 Ventura drawing (2016), vector file by Martin Grandjean (2021).  However, it should be noted that the PV-1 was not introduced until late the previous year, so the actual planes observed by Wald and his colleagues would have been spitfires. https://en.wikipedia.org/wiki/Survivorship_bias#/media/File:Survivorship-bias.svg
+* __Plane__: Illustration of a well-known survivorship bias example. Statistician Abraham Wald was asked to propose where planes flying over Europe should be reinforced.  Damage had been observed on returning planes, so of course many assumed areas where damage was observed were the ones that should be more protected.  Wald clelverly realized that the the planes with damage outside those areas received fatal damage This illustration from Wikipedia is based on the original report by Abraham Wald (1943), picture concept by Cameron Moll (2005, claimed on Twitter and credited by Mother Jones), new version by McGeddon based on a Lockheed PV-1 Ventura drawing (2016), vector file by Martin Grandjean (2021). 
+
+    * Wikepedia on Survivorship Bias:  <a href="https://en.wikipedia.org/wiki/Survivorship_bias">https://en.wikipedia.org/wiki/Survivorship_bias</a>,  Image file:  <a href="https://en.wikipedia.org/wiki/Survivorship_bias/File:Survivorship-bias.svg ">https://en.wikipedia.org/wiki/Survivorship_bias/File:Survivorship-bias.svg </a>  
 <p align="center">
 <img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/Survivorship-bias-image.png" width="200"  />
-<\p>
+    * The Wikepedia Lockheed PV-1 was in fact unlikely to have been among the aircraft observed by Wald. It was introduced only in late 1942, and it was used for naval patrol and not overland flying where planes were subject to damage. 
+
 
 <p align="center"><sub><sub>
 _Illustration of Wald's Observations of Plane Damage_<br /> 
-https://en.wikipedia.org/wiki/Survivorship_bias#/media/File:Survivorship-bias.svg
 <\sub><\sub><\p>
 
 
