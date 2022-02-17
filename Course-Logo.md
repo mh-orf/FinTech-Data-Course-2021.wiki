@@ -14,3 +14,4 @@ Reflections:
 * Wald's famous insight illustrates the importance of "thinking outside the data."  The quantity of data collected continues to increase at an astounding pace, but beyond it there remains a vast quantity of *information* that's not captured. Traditional consumer lending data is especially limited, it focuses on repayment of loans that were made previously, so only consumers who 'survive' some initial selection process are represented. FinTech lenders like Petal and FundingU use novel data sources to overcome that bias, allowing them to engage with a larger pool of consumers.
 * What constitutes an explanation? Does your credit score remind you of a goldfish? Analogies can be powerful, and  successful engineers often adapt existing tools to new contexts. But beware of flying your drone into your fish bowl.
 
+Logo image credit: Theo Coulson 
