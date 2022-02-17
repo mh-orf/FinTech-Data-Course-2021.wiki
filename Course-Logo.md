@@ -15,3 +15,9 @@ Reflections:
 * What constitutes an explanation? Does your credit score remind you of a goldfish? Analogies can be powerful, and  successful engineers often adapt existing tools to new contexts. But beware of flying your drone into your fish bowl.
 
 Logo image credit: Theo Coulson 
+
+More detailed logo/conceptual illustration:
+
+<p align="center">
+<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/fintech-data-big-logo.jpg" width="400"  />
+<\p>
