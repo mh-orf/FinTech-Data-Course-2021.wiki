@@ -1,5 +1,5 @@
 <p align="center">
-<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/fintech-data-logo-mini.jpg" width="300"  />
+<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/fintech-data-big-logo.jpg" width="400"  />
 <\p>
 
 Sources:
@@ -16,8 +16,9 @@ Reflections:
 
 Logo image credit: Theo Coulson 
 
-More detailed logo/conceptual illustration:
+Less detailed logo:
+
 
 <p align="center">
-<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/fintech-data-big-logo.jpg" width="400"  />
+<img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/fintech-data-logo-mini.jpg" width="300"  />
 <\p>
