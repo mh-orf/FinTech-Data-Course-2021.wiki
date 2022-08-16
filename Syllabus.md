@@ -22,7 +22,7 @@ Margaret Holen
 Over recent decades, new data sources and machine learning models have enabled rapid evolution across financial services, with especially substantial and ongoing shifts in consumer lending. This course presents data science topics in the context of finance, business strategy and policy issues important to inclusive lending, including fairness and explainability of algorithms. Required work includes technical problem sets, assigned reading and participation in class discussion, which will be complemented by outside speakers.
 
 **Learning Objectives**
-- Reason through issues by combining quantitative analysis, rigorous mathematical logic, and context from the application domain, including business goals, social values, and regulatory constraints.  
+- Reason through issues by combining quantitative analysis, rigorous mathematical logic, and context from the application domain, including business goals, social values, and regulatory frameworks.  
 -   Develop competence with technical topics in finance, risk,
     machine learning and algorithmic fairness, and gain experience with
     common data science tools.
