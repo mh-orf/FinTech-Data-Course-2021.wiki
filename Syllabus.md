@@ -11,7 +11,7 @@ Course Syllabus
 
 <h4 align="center">
 Margaret Holen
-<\h4> <\br>
+
 
 <p align="center">
 <img  src="https://github.com/mh-orf/FinTech-Data-Course-2021/blob/main/images/fintech-data-logo-mini.jpg" width="100"  />
