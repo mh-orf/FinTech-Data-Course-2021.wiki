@@ -5,10 +5,10 @@ Financial Technology & Data Innovation
 <h3 align="center">
 Princeton University Spring 2021 <a href="https://registrar.princeton.edu/course-offerings/course-details?term=1214&courseid=012024">(ORF 473) </a> <br /> 
 Columbia University Fall 2020 (Stats GR5293-004)
-<\h3>
+
 <h3 align="center">
 Course Syllabus
-<\h3>
+
 <h4 align="center">
 Margaret Holen
 <\h4> <\br>
